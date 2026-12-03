@@ -1,0 +1,22 @@
+:root {
+    --steel: #18222B;
+    --deep-blue: #14364C;
+    --light-blue: #2B7A9B;
+    --accent: #0ea5e9;
+    --accent-soft: #38bdf8;
+
+    --silver: #aeb4b9;
+    --white: #c4cad0;
+    --card-bg: #ffffff;
+    --border-light: #e2e8f0;
+    --dark: #1E293B;
+    --text-muted: #425268;
+    --text-light: #F1F5F9;
+    --blak:#000000;
+
+    --overlay-dark: rgba(15, 25, 38, 0.82);
+    --shadow-sm: rgba(0, 0, 0, 0.08);
+    --shadow-md: rgba(0, 0, 0, 0.2);
+    --shadow-lg: rgba(0, 0, 0, 0.85);
+    --accent-glow: rgba(43, 122, 155, 0.35);
+}

@@ -1,0 +1,344 @@
+body {
+    box-sizing: border-box;
+    margin: 0px;
+    color: var(--text-dark);
+    background-color: var(--silver);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+}
+
+.pageheader {
+    background-color: var(--steel);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    height: 80px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px var(--shadow-md);
+}
+
+.logo {
+    margin: 0;
+    font-weight: bold;
+    font-size: 12px;
+    color: var(--text-light);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.logo span:last-child {
+    color: var(--light-blue);
+    text-shadow: 0px 0px 2px var(--accent-glow);
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.photo {
+    display: inline-flex;
+    align-items: center;
+}
+
+.photo img {
+    border-radius: 6px;
+}
+
+/* nav*/
+nav {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nabar {
+    text-decoration: none;
+    color: var(--text-light);
+    cursor: pointer;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: 500;
+    transition: all 0.25s ease;
+}
+
+.nabar:hover {
+    background-color: var(--accent-glow);
+    color: var(--card-bg);
+}
+
+nav a.active {
+    background-color: var(--light-blue);
+    color: var(--card-bg);
+    font-weight: bold;
+    box-shadow: 0 2px 8px var(--accent-glow);
+}
+
+.par {
+    max-width: 100%;
+    min-height: 60vh;
+    background-image:
+        linear-gradient(var(--overlay-dark), var(--overlay-dark)),
+        url(../photo/photo_2026-11-29_23-41-39.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-button:hover {
+    background-color: var(--accent-glow);
+    color: var(--card-bg);
+}
+
+.hero-button {
+    margin-top: 45px;
+    display: inline-block;
+    background-color: var(--light-blue);
+    color: var(--white);
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 20px rgba(52, 152, 219, 0.4);
+    text-decoration: none;
+
+
+}
+
+.hero-badge {
+    display: inline-block;
+    padding: 8px 22px;
+    border-radius: 50px;
+    border: 1px solid var(--accent-soft);
+    background-color: var(--accent-glow);
+    color: var(--accent-soft);
+    font-size: 14px;
+    font-weight: 500;
+    text-shadow: none;
+    letter-spacing: 0.5px;
+}
+
+.hero-content {
+    text-align: center;
+}
+
+.hero-content p,
+.par h1 {
+    color: var(--text-light);
+}
+
+.services {
+    background-color: var(--white);
+    padding: 70px 20px;
+}
+
+.header-ser {
+    text-align: center;
+    width: 70%;
+    margin: 0 auto 30px auto;
+
+    h2 {
+        color: var(--text-dark);
+        font-size: 34px;
+        font-weight: 750;
+        margin-bottom: 15px;
+    }
+}
+
+.cards {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background-color: var(--card-bg);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px var(--shadow-sm);
+    border: 1px solid var(--border-light);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px var(--shadow-lg);
+}
+
+.card-image {
+    position: relative;
+    height: 210px;
+    width: 100%;
+    background-color: var(--text-dark);
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+.descript {
+    position: absolute;
+    bottom: 12px;
+    right: 12px;
+    background-color: var(--overlay-dark);
+    color: var(--card-bg);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 6px;
+}
+
+.card-body {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+
+    p {
+        color: var(--text-muted);
+        font-size: 15px;
+        line-height: 1.5;
+        margin-bottom: 20px;
+    }
+}
+
+.list {
+    list-style: none;
+    padding: 0;
+    margin-top: auto;
+    border-top: 1px solid var(--border-light);
+    padding-top: 15px;
+
+    li {
+        position: relative;
+        padding-left: 24px;
+        color: var(--text-muted);
+        font-size: 13.5px;
+        margin-bottom: 10px;
+        line-height: 1.4;
+    }
+}
+
+.list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-weight: bold;
+    font-size: 15px;
+}
+
+footer {
+    background-color: var(--steel);
+    color: var(--text-light);
+    text-align: center;
+    padding: 16px 0px;
+    width: 100%;
+    font-size: 18px;
+    margin-top: auto;
+    border-top: 3px solid var(--light-blue);
+}
+
+footer p {
+    margin: 0;
+}
+
+.maco {
+    text-decoration: none;
+    color: var(--light-blue);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.maco:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+
+    .pageheader {
+        flex-direction: column;
+        height: auto;
+        padding: 12px 10px;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .head {
+        margin: 0;
+        text-align: center;
+    }
+
+    nav {
+        margin-right: 0;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 6px;
+    }
+
+    .page1 {
+        padding: 6px 12px;
+        font-size: 14px;
+        height: auto;
+        margin: 0;
+    }
+
+    .par {
+        height: auto;
+        min-height: 60vh;
+        padding: 50px 15px;
+    }
+
+    .hero-badge {
+        font-size: 12px;
+        padding: 6px 14px;
+    }
+
+    .par h1 {
+        font-size: 26px;
+        line-height: 1.3;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .services {
+        padding: 40px 15px;
+    }
+
+    .header-ser {
+        width: 100%;
+    }
+
+    .header-ser h2 {
+        font-size: 26px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .card-body {
+        padding: 20px;
+    }
+
+}

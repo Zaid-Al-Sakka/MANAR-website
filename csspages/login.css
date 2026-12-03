@@ -1,0 +1,299 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    
+}
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+        font-family: Arial, sans-serif;
+
+}
+
+.pageheader {
+    background-color: var(--steel);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    height: 80px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px var(--shadow-md);
+}
+
+.logo {
+    margin: 0;
+    font-weight: bold;
+    font-size: 12px;
+    color: var(--text-light);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.logo span:last-child {
+    color: var(--light-blue);
+    text-shadow: 0px 0px 2px var(--accent-glow);
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.photo {
+    display: inline-flex;
+    align-items: center;
+}
+
+.photo img {
+    border-radius: 6px;
+}
+
+/* nav*/
+nav {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nabar {
+    text-decoration: none;
+    color: var(--text-light);
+    cursor: pointer;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: 500;
+    transition: all 0.25s ease;
+}
+
+.nabar:hover {
+    background-color: var(--accent-glow);
+    color: var(--card-bg);
+}
+
+nav a.active {
+    background-color: var(--light-blue);
+    color: var(--card-bg);
+    font-weight: bold;
+    box-shadow: 0 2px 8px var(--accent-glow);
+}
+.main-container {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: var(--silver);
+}
+
+.card {
+    position: relative;
+    width: 100%;
+    max-width: 820px;
+    min-height: 450px;
+    background-color: var(--card-bg);
+    border-radius: 16px;
+    box-shadow: 0 20px 50px rgba(10, 77, 60, 0.08);
+    display: flex;
+    overflow: hidden;
+}
+
+.diagonal-bg {
+    position: absolute;
+    inset: 0;
+    background-color: var(--steel);
+    clip-path: polygon(42% 0, 100% 0, 100% 100%, 82% 100%);
+    z-index: 1;
+}
+
+.form-section {
+    position: relative;
+    z-index: 2;
+    width: 52%;
+    padding: 55px 45px 55px 55px;
+    display: flex;
+    flex-direction: column;
+    justify-content:right;
+}
+
+.subtitle {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: var(--light-blue);
+    text-transform: uppercase;
+    margin-bottom: 6px;
+}
+.title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 35px;
+}
+.input-group {
+    position: relative;
+    margin-bottom: 24px;
+}
+
+.input-group input {
+    width: 100%;
+    border: none;
+    border-bottom: 2px solid var(--deep-blue);
+    padding: 10px 0;
+    font-size: 0.85rem;
+    font-family: inherit;
+    color: var(--light-blue);
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.input-group input::placeholder {
+    color: var(--silver);
+}
+
+.input-group input:focus {
+    border-bottom-color: var(--accent-soft);
+}
+
+.btn-submit {
+    width: 100%;
+    margin-top: 10px;
+    padding: 13px;
+    background-color: var(--light-blue);
+    color:var(--card-bg);
+    border: none;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background-color 0.25s ease;
+}
+
+.btn-submit:hover {
+    background-color: var(--steel);
+}
+
+.signup-prompt {
+    margin-top: 22px;
+    text-align: center;
+    font-size: 0.75rem;
+    color: var(--blak);
+}
+
+.signup-prompt a {
+    color: var(--light-blue);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.signup-prompt a:hover {
+    opacity: 0.5;
+}
+
+.welcome-section {
+    position: relative;
+    z-index: 2;
+    width: 48%;
+    padding: 55px 45px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+    text-align: right;
+    color:var(--card-bg);
+}
+
+.welcome-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.35rem;
+    font-weight: 700;
+    line-height: 1.15;
+}
+
+.welcome-title span {
+    color: var(--light-blue);
+    font-style: italic;
+}
+
+footer {
+  background-color: var(--steel);
+  color: var(--text-light);
+  text-align: center;
+  padding: 16px 0px;
+  width: 100%;
+  font-size: 18px;
+  margin-top: auto;
+  border-top: 3px solid var(--light-blue);
+}
+
+footer p {
+  margin: 0;
+}
+
+.maco {
+  text-decoration: none;
+  color: var(--light-blue);
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.maco:hover {
+  text-decoration: underline;
+}
+@media (max-width: 720px) {
+    .pageheader {
+        flex-direction: column;
+        height: auto;
+        padding: 15px 10px;
+        gap: 12px;
+    }
+    
+    nav {
+        gap: 6px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nabar {
+        padding: 6px 12px;
+        font-size: 15px;
+    }
+
+    .card {
+        flex-direction: column;
+        max-width: 420px;
+        min-height: auto;
+    }
+
+    .diagonal-bg {
+        clip-path: polygon(0 68%, 100% 60%, 100% 100%, 0% 100%);
+    }
+
+    .form-section {
+        width: 100%;
+        padding: 35px 25px 60px;
+    }
+
+    .welcome-section {
+        width: 100%;
+        padding: 30px 25px;
+        align-items: center;
+        text-align: center;
+    }
+
+    .welcome-title {
+        font-size: 1.9rem;
+    }
+
+    footer {
+        font-size: 15px;
+        padding: 12px 10px;
+    }
+}
